@@ -6464,5 +6464,482 @@
       ],
       "tip": "Ham is already salty, so go very light on Nature's Seasoning and skip extra salt. Check that the mustard and ham are gluten-free if needed."
     }
+  },
+  {
+    "id": "instant-pot-zuppa-toscana",
+    "title": "WingsCrew Zuppa Toscana (Instant Pot Sausage & Spinach Soup)",
+    "sourceUrl": null,
+    "inspiredBy": false,
+    "servings": 6,
+    "totalMinutes": 45,
+    "notes": "Our take: Instant Pot, spinach instead of kale, and milk plus a little cream cheese instead of a cup of heavy cream. We mash some of the potatoes to thicken it, and season with Nature's Seasoning and garlic instead of lots of salt. No bacon — the sausage carries it. Cook the sausage to 160°F. Rough cost: about $1.75 a serving with store-brand Italian sausage, a 5-lb bag of russets and Great Value broth (estimate).",
+    "ingredients": [
+      {
+        "item": "Italian sausage (H-E-B or store-brand), casings removed if links",
+        "qty": 1,
+        "unit": "lb"
+      },
+      {
+        "item": "yellow onion, diced",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "item": "garlic cloves, minced",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "item": "russet potatoes, peeled and cut into ¾-inch cubes (about 4 cups)",
+        "qty": 1.5,
+        "unit": "lb"
+      },
+      {
+        "item": "low-sodium chicken broth (Great Value or Hill Country Fare)",
+        "qty": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "Nature's Seasoning",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "garlic powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "black pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "red pepper flakes",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "item": "milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "cream cheese (Great Value or Hill Country Fare), cubed",
+        "qty": 2,
+        "unit": "oz"
+      },
+      {
+        "item": "fresh spinach, roughly chopped (H-E-B 9 oz bag)",
+        "qty": 1,
+        "unit": "bag"
+      }
+    ],
+    "steps": [
+      "Set the Instant Pot to Sauté. Add the sausage and break it up. Cook, stirring, until it's browned and a piece in the center reads 160°F, about 6 to 8 minutes. Scoop the sausage into a bowl. Pour off all but about 1 Tbsp of the grease.",
+      "Add the onion and cook 3 minutes, until soft. Add the garlic and red pepper flakes and stir 30 seconds.",
+      "Pour in about ½ cup of the broth and scrape the bottom well so nothing is stuck (this prevents the Burn warning). Turn off Sauté.",
+      "Add the potatoes, the rest of the broth, Nature's Seasoning, garlic powder, pepper and the cooked sausage. Lock the lid, set the valve to Sealing, and pressure cook on High for 5 minutes.",
+      "Let the pressure release naturally for 10 minutes, then carefully quick-release the rest, keeping your hand and face away from the valve.",
+      "Mash a few of the potatoes right in the pot, leaving most of them in chunks.",
+      "Set to Sauté on Low (or Keep Warm). Stir in the milk and cream cheese until the cream cheese melts. Heat until steaming, but don't let it boil hard so the milk doesn't curdle.",
+      "Turn off the heat. Stir in the spinach until it wilts, about 1 minute. Taste and add salt only if it needs it.",
+      "Cool leftovers within 2 hours and refrigerate up to 4 days; reheat to steaming hot (165°F)."
+    ],
+    "tags": [
+      "soup",
+      "instant-pot",
+      "dinner",
+      "lunch",
+      "sausage",
+      "potatoes",
+      "spinach",
+      "comfort-food",
+      "make-ahead",
+      "cheap",
+      "gluten-free",
+      "contains-dairy"
+    ],
+    "sections": [
+      "Instant Pot",
+      "Dinner",
+      "Lunch"
+    ],
+    "seasoning": {
+      "base": "Nature's Seasoning, fresh and powdered garlic, black pepper and red pepper flakes",
+      "tryThis": [
+        "kale instead of spinach, stirred in for 2 to 3 minutes",
+        "a pinch of smoked paprika",
+        "a spoon of sour cream in each bowl",
+        "hot sauce at the table"
+      ],
+      "tip": "Sausage and broth are already salty, so season light and taste at the end. Check that your sausage and broth are labeled gluten-free if that matters for your crew. No Instant Pot? Brown the sausage in a pot, simmer the potatoes in the broth 15 to 20 minutes until tender, and finish the same way."
+    }
+  },
+  {
+    "id": "pasta-e-fagioli",
+    "title": "WingsCrew Pasta e Fagioli",
+    "sourceUrl": null,
+    "inspiredBy": false,
+    "servings": 6,
+    "totalMinutes": 45,
+    "notes": "Our take: one-pot with ground beef (not sausage), cheap elbows instead of ditalini, and pinto beans plus kidney beans. Nature's Seasoning, oregano and a pinch of chili powder instead of a long Italian herb list. Add the pasta at the end so leftovers don't turn to mush. Cook the beef to 160°F. Rough cost: about $2.00 a serving (6 hearty bowls) with store-brand ground beef, canned beans and Great Value elbows (estimate).",
+    "ingredients": [
+      {
+        "item": "corn oil",
+        "qty": 1,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "ground beef, 80/20 (H-E-B or Great Value)",
+        "qty": 1,
+        "unit": "lb"
+      },
+      {
+        "item": "yellow onion, diced",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "item": "carrots, diced",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "item": "celery, diced",
+        "qty": 2,
+        "unit": "ribs"
+      },
+      {
+        "item": "garlic cloves, minced",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "item": "diced tomatoes, 14.5 oz, with juice (Hill Country Fare or Great Value)",
+        "qty": 1,
+        "unit": "can"
+      },
+      {
+        "item": "tomato sauce, 8 oz (Hill Country Fare)",
+        "qty": 1,
+        "unit": "can"
+      },
+      {
+        "item": "pinto beans, 15.5 oz, drained and rinsed (Great Value)",
+        "qty": 1,
+        "unit": "can"
+      },
+      {
+        "item": "kidney beans, 15 oz, drained and rinsed (H-E-B or Great Value)",
+        "qty": 1,
+        "unit": "can"
+      },
+      {
+        "item": "low-sodium chicken broth (Great Value or Hill Country Fare)",
+        "qty": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "Nature's Seasoning",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "dried oregano",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "garlic powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "chili powder",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "item": "black pepper",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "item": "dry elbow macaroni or ditalini (Great Value)",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "shredded sharp cheddar or grated Parmesan, for topping (optional)",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Heat the oil in a big pot on medium. Add the ground beef and cook, breaking it up, until it's browned and a piece in the center reads 160°F, about 6 to 8 minutes. Spoon off extra grease.",
+      "Add the onion, carrots and celery. Cook 5 minutes, until the onion is soft. Add the garlic and stir 30 seconds.",
+      "Stir in the diced tomatoes with their juice, tomato sauce, both cans of beans, broth, Nature's Seasoning, oregano, garlic powder, chili powder and pepper. Scrape the bottom of the pot.",
+      "Bring to a boil, then turn down and simmer 15 minutes, uncovered, so the flavors come together and the carrots are tender.",
+      "Stir in the dry pasta and simmer 8 to 10 minutes more, stirring often so it doesn't stick, until the pasta is just tender. Add a splash of water or broth if it gets too thick. Taste and add salt only if it needs it.",
+      "Ladle into bowls and top with a little cheddar or Parmesan if you like. Cool leftovers within 2 hours and refrigerate up to 4 days; reheat to steaming hot (165°F). The pasta will keep soaking up broth, so add a splash of water when you reheat.",
+      "Instant Pot option: On Sauté, brown the beef to 160°F, then cook the onion, carrots, celery and garlic. Pour in a splash of broth and scrape the bottom well. Add the tomatoes, tomato sauce, beans, the rest of the broth and the spices (not the pasta). Lock the lid, set the valve to Sealing, and pressure cook on High for 5 minutes; carefully quick-release. Stir in the pasta and cook on Sauté 6 to 8 minutes, until just tender."
+    ],
+    "tags": [
+      "soup",
+      "dinner",
+      "lunch",
+      "beef",
+      "beans",
+      "pinto-beans",
+      "one-pot",
+      "instant-pot",
+      "comfort-food",
+      "make-ahead",
+      "cheap",
+      "stovetop",
+      "contains-gluten",
+      "contains-dairy"
+    ],
+    "sections": [
+      "Dinner",
+      "Lunch",
+      "Instant Pot"
+    ],
+    "seasoning": {
+      "base": "Nature's Seasoning, oregano, garlic and a pinch of chili powder",
+      "tryThis": [
+        "a bay leaf in the simmer, pulled out before serving",
+        "red pepper flakes",
+        "a splash of red wine vinegar at the end",
+        "ditalini if you find it on sale"
+      ],
+      "tip": "Canned beans, tomatoes and broth are already salty, so wait until the end to taste for salt. Skip the cheese if you want it dairy-free. For neater leftovers, cook the pasta in a separate pot and add it to each bowl."
+    }
+  },
+  {
+    "id": "no-bake-vanilla-wafer-tiramisu",
+    "title": "WingsCrew No-Bake Vanilla Wafer Tiramisu",
+    "sourceUrl": null,
+    "inspiredBy": false,
+    "servings": 9,
+    "totalMinutes": 260,
+    "notes": "Our take: no raw eggs and no pricey mascarpone or ladyfingers. We beat store-brand cream cheese with whipped cream, vanilla and a pinch of salt, then layer it with vanilla wafers dipped in strong cooled coffee. A dusting of cocoa and a pinch of cinnamon on top. No-bake. 20 minutes hands-on; total includes at least 4 hours in the fridge. Rough cost: about 70¢ a serving with Great Value cream cheese and vanilla wafers (estimate).",
+    "ingredients": [
+      {
+        "item": "cream cheese (Great Value or Hill Country Fare), softened",
+        "qty": 8,
+        "unit": "oz"
+      },
+      {
+        "item": "powdered sugar",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "item": "vanilla extract",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "salt",
+        "qty": "pinch",
+        "unit": ""
+      },
+      {
+        "item": "cold heavy whipping cream",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "strong coffee, cooled (or 1 Tbsp instant coffee dissolved in 1 cup hot water, then cooled completely)",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "vanilla wafers (Great Value or Hill Country Fare), about 1 box",
+        "qty": 11,
+        "unit": "oz"
+      },
+      {
+        "item": "unsweetened cocoa powder",
+        "qty": 2,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "ground cinnamon",
+        "qty": "pinch",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Beat the softened cream cheese, powdered sugar, vanilla and a pinch of salt in a bowl until smooth and no lumps remain.",
+      "In a separate cold bowl, beat the heavy cream to stiff peaks. Fold the whipped cream into the cream cheese mixture until it's even and fluffy. Don't use raw eggs in this cream.",
+      "Pour the cooled coffee into a shallow dish. Hot coffee will melt the cream and make the wafers fall apart.",
+      "Dip wafers one at a time into the coffee for 1 to 2 seconds, just to moisten, and lay them in a single layer in an 8×8 pan. Don't soak them or they'll turn to mush.",
+      "Spread half the cream over the wafers. Add another dipped-wafer layer, then the rest of the cream. A third wafer layer is fine if you have extra.",
+      "Stir the cocoa and cinnamon together and dust the top through a small strainer or a spoon.",
+      "Cover and refrigerate at least 4 hours, or overnight, before cutting into 9 squares. Keep it cold and don't leave it out more than 2 hours. It keeps 3 days in the fridge."
+    ],
+    "tags": [
+      "sweet",
+      "dessert",
+      "no-bake",
+      "make-ahead",
+      "chocolate",
+      "vegetarian",
+      "cheap",
+      "contains-dairy",
+      "contains-gluten"
+    ],
+    "sections": [
+      "Bachelor Sweets"
+    ],
+    "seasoning": {
+      "base": "Vanilla, cocoa, a pinch of cinnamon and a tiny pinch of salt",
+      "tryThis": [
+        "mascarpone instead of cream cheese, if it's on sale",
+        "a spoon of rum or coffee liqueur in the coffee (skip this if you're cooking for kids)",
+        "a drizzle of chocolate syrup on each square",
+        "espresso or extra-strong instant coffee for a bolder coffee flavor"
+      ],
+      "tip": "Soften the cream cheese on the counter about 30 minutes so it beats smooth. The pinch of salt makes the cream taste sweeter. The coffee has to be cold. Some vanilla wafers are made with egg; check the box if that matters."
+    }
+  },
+  {
+    "id": "wingscrew-minestrone",
+    "title": "WingsCrew Minestrone (Cheap Veggie Bean & Pasta Soup)",
+    "sourceUrl": null,
+    "inspiredBy": false,
+    "servings": 6,
+    "totalMinutes": 45,
+    "notes": "Our take: a pantry minestrone built on canned beans, canned tomatoes, frozen mixed vegetables and fresh potato, with Nature's Seasoning and garlic doing the work instead of lots of salt. The pasta cooks right in the pot. It's meatless and cheap, so it works next to the Zuppa Toscana and Pasta e Fagioli. Rough cost: about $1.25 a serving with store-brand canned goods and a frozen veggie bag (estimate).",
+    "ingredients": [
+      {
+        "item": "olive oil or corn oil",
+        "qty": 2,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "yellow onion, diced",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "item": "carrots, diced",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "item": "celery ribs, diced",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "item": "garlic cloves, minced",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "item": "russet potato, peeled and cut into 1/2-inch cubes",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "item": "diced tomatoes (H-E-B or Hill Country Fare), with juice",
+        "qty": 1,
+        "unit": "14.5-oz can"
+      },
+      {
+        "item": "tomato sauce",
+        "qty": 1,
+        "unit": "8-oz can"
+      },
+      {
+        "item": "low-sodium chicken or vegetable broth",
+        "qty": 6,
+        "unit": "cups"
+      },
+      {
+        "item": "kidney beans, drained and rinsed",
+        "qty": 1,
+        "unit": "15-oz can"
+      },
+      {
+        "item": "great northern or cannellini beans, drained and rinsed",
+        "qty": 1,
+        "unit": "15-oz can"
+      },
+      {
+        "item": "frozen mixed vegetables (green beans, corn, peas)",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "small pasta (ditalini, small shells or elbows)",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "Nature's Seasoning",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "Italian seasoning",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "black pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "fresh spinach, chopped (optional)",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "item": "grated Parmesan, for topping",
+        "qty": 0.25,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Heat the oil in a big pot over medium heat. Add the onion, carrots and celery and cook, stirring now and then, until soft, about 6 minutes.",
+      "Add the garlic and stir 30 seconds.",
+      "Add the potato, diced tomatoes, tomato sauce, broth, Nature's Seasoning, Italian seasoning and pepper. Bring to a boil, then turn down to a simmer and cook 10 minutes.",
+      "Stir in both cans of beans, the frozen vegetables and the pasta. Simmer, stirring every few minutes so the pasta doesn't stick, until the pasta and potato are tender, about 10 to 12 minutes. Add a splash of water if it gets too thick.",
+      "Turn off the heat and stir in the spinach until it wilts. Taste and add salt only if it needs it.",
+      "Serve topped with Parmesan.",
+      "Cool leftovers within 2 hours and refrigerate up to 4 days; the pasta soaks up broth, so add a little water when you reheat to steaming hot (165°F)."
+    ],
+    "tags": [
+      "soup",
+      "dinner",
+      "lunch",
+      "vegetarian-option",
+      "beans",
+      "pasta",
+      "vegetables",
+      "make-ahead",
+      "cheap",
+      "contains-wheat",
+      "contains-dairy"
+    ],
+    "sections": [
+      "Dinner",
+      "Lunch"
+    ],
+    "seasoning": {
+      "base": "Nature's Seasoning, fresh garlic, Italian seasoning and black pepper",
+      "tryThis": [
+        "a pinch of red pepper flakes for heat",
+        "a parmesan rind simmered in the pot, pulled out before serving",
+        "browned ground beef or Italian sausage (cooked to 160°F) to make it heartier"
+      ],
+      "tip": "Use vegetable broth and skip the Parmesan to make it fully vegetarian and dairy-free."
+    }
   }
 ]
