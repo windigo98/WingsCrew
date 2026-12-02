@@ -127,8 +127,85 @@
     // Dropped. Not in the store.
     "93",
   ];
+  // WingsCrew Color Adventures redraw review (PR #8 in WingsCrew-Color-Adventures).
+  // 48 pictures in 7 older packs, each shown as OLD next to NEW in one image
+  // (NN-name.webp), plus "New only" (NN-name-new.webp) and "Old only"
+  // (NN-name-old.webp). Images live in sets/color-adventures-redo/.
+  // Item ids are cba-NN-name, NN = 01 to 48. Do not reuse them.
+  var CBA_REDO = [
+    // [file name without .webp, pack, picture, tier]
+      ["01-sunny-dragon", "Starter", "Sunny Dragon", "Little Kids"],
+      ["02-fantasy-castle", "Starter", "Fantasy Castle", "Little Kids"],
+      ["03-meadow-fox", "Starter", "Meadow Fox", "Big Kids"],
+      ["04-forest-walk", "Starter", "Forest Walk", "Big Kids"],
+      ["05-ocean-fish", "Starter", "Ocean Fish", "Big Kids"],
+      ["06-garden-mandala", "Starter", "Garden Mandala", "Adults"],
+      ["07-friendly-whale", "Ocean Wonders", "Friendly Whale", "Little Kids"],
+      ["08-starfish-pool", "Ocean Wonders", "Starfish Pool", "Little Kids"],
+      ["09-coral-palace", "Ocean Wonders", "Coral Palace", "Big Kids"],
+      ["10-dolphin-leap", "Ocean Wonders", "Dolphin Leap", "Big Kids"],
+      ["11-seahorse-garden", "Ocean Wonders", "Seahorse Garden", "Big Kids"],
+      ["12-reef-glow", "Ocean Wonders", "Reef Glow", "Adults"],
+      ["13-pearl-window", "Ocean Wonders", "Pearl Window", "Adults"],
+      ["14-steam-friend", "All Aboard", "Steam Friend", "Little Kids"],
+      ["15-bridge-crossing", "All Aboard", "Bridge Crossing", "Little Kids"],
+      ["16-colorful-cars", "All Aboard", "Colorful Cars", "Little Kids"],
+      ["17-station-stop", "All Aboard", "Station Stop", "Little Kids"],
+      ["18-tunnel-hello", "All Aboard", "Tunnel Hello", "Little Kids"],
+      ["19-moon-caboose", "All Aboard", "Moon Caboose", "Little Kids"],
+      ["20-baby-phoenix", "Fantastical Creatures", "Baby Phoenix", "Little Kids"],
+      ["21-unicorn-meadow", "Fantastical Creatures", "Unicorn Meadow", "Little Kids"],
+      ["22-sea-serpent", "Fantastical Creatures", "Sea Serpent", "Big Kids"],
+      ["23-griffin-perch", "Fantastical Creatures", "Griffin Perch", "Big Kids"],
+      ["24-night-owl", "Fantastical Creatures", "Night Owl", "Big Kids"],
+      ["25-phoenix-rise", "Fantastical Creatures", "Phoenix Rise", "Adults"],
+      ["26-dragon-queen", "Fantastical Creatures", "Dragon Queen", "Adults"],
+      ["27-celestial-wolf", "Fantastical Creatures", "Celestial Wolf", "Adults"],
+      ["28-lotus-dawn", "Mandalas & Patterns", "Lotus Dawn", "Adults"],
+      ["29-star-gate", "Mandalas & Patterns", "Star Gate", "Adults"],
+      ["30-sunburst-gold", "Mandalas & Patterns", "Sunburst", "Adults"],
+      ["31-indigo-kaleido", "Mandalas & Patterns", "Indigo Kaleido", "Adults"],
+      ["32-rose-window", "Mandalas & Patterns", "Rose Window", "Adults"],
+      ["33-ocean-spiral", "Mandalas & Patterns", "Ocean Spiral", "Adults"],
+      ["34-ember-geometry", "Mandalas & Patterns", "Ember Geometry", "Adults"],
+      ["35-moon-petal", "Mandalas & Patterns", "Moon Petal", "Big Kids"],
+      ["36-moon-hare", "Lantern Gallery", "Moon Hare", "Adults"],
+      ["37-clock-garden", "Lantern Gallery", "Clock Garden", "Adults"],
+      ["38-peacock-gate", "Lantern Gallery", "Peacock Gate", "Adults"],
+      ["39-glass-butterfly", "Lantern Gallery", "Glass Butterfly", "Adults"],
+      ["40-amber-compass", "Lantern Gallery", "Amber Compass", "Adults"],
+      ["41-fern-rose", "Lantern Gallery", "Fern Rose", "Adults"],
+      ["42-pumpkin-patch", "Halloween", "Pumpkin Patch", "Little Kids"],
+      ["43-friendly-ghost", "Halloween", "Friendly Ghost", "Little Kids"],
+      ["44-black-cat", "Halloween", "Black Cat", "Big Kids"],
+      ["45-haunted-house", "Halloween", "Haunted House", "Big Kids"],
+      ["46-moon-bats", "Halloween", "Moon Bats", "Big Kids"],
+      ["47-skull-garden", "Halloween", "Skull Garden", "Adults"],
+      ["48-skull-mandala", "Halloween", "Skull Mandala", "Adults"],
+  ].map(function (row) {
+    return {
+      id: "cba-" + row[0],
+      title: row[1] + ": " + row[2],
+      description:
+        "WingsCrew Color Adventures. " + row[1] + " pack, " + row[3] +
+        ". Left is the old picture, right is the new redraw (Grok Imagine). Use the buttons to see each one by itself.",
+      image: row[0] + ".webp",
+      extras: [
+        { image: row[0] + "-new.webp", label: "New only" },
+        { image: row[0] + "-old.webp", label: "Old only" },
+      ],
+    };
+  });
+
   window.WINGS_IN_STORE = IN_STORE;
   window.WINGS_REVIEW_OTHER = [
+    {
+      id: "color-adventures-redo",
+      title: "WingsCrew Color Adventures redraw (old vs new)",
+      version: 1,
+      imageBase: "sets/color-adventures-redo/",
+      items: CBA_REDO,
+    },
     // {
     //   id: "example",
     //   title: "Example",
