@@ -65,3 +65,7 @@ node crew-lab/hot-or-not-review/test-export.js
 ```
 
 The script builds 500 shirt picks, 90 book picks from the files in `crew-lab/coloring-review/sets/`, and a few other picks. It checks the URL limit, the BEGIN/END counts, the checksum, and that the parts union to the full list with nothing missing or repeated. It also pastes those emails back through `shortenReceived` and checks that Hot lines are left off, and that a missing part is named instead of being treated as the whole review.
+
+## WingsCrew Color Adventures redraw set
+
+The Other tab has a set called "WingsCrew Color Adventures redraw (old vs new)": 48 pictures from 7 older packs, redrawn in Grok Imagine (WingsCrew-Color-Adventures PR #8). Each card shows the old picture next to the new one. The buttons show **New only** or **Old only**. Item ids are `cba-01-sunny-dragon` to `cba-48-skull-mandala`, and the copied review lines look like `color-adventures-redo cba-01-sunny-dragon: Hot`. Images are in `sets/color-adventures-redo/` (`NN-name.webp`, `-new.webp`, `-old.webp`). The set is defined in `assets/review-queue.js`.
