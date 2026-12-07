@@ -6941,5 +6941,293 @@
       ],
       "tip": "Use vegetable broth and skip the Parmesan to make it fully vegetarian and dairy-free."
     }
+  },
+  {
+    "id": "wingscrew-instant-pot-honey-cinnamon-rice-pudding",
+    "title": "WingsCrew Honey Cinnamon Rice Pudding (Instant Pot)",
+    "sourceUrl": null,
+    "inspiredBy": false,
+    "servings": 6,
+    "totalMinutes": 35,
+    "notes": "Our take: plain long-grain rice cooks fast under pressure, then milk, honey and cinnamon turn it creamy on Sauté. We add the milk after pressure cooking so nothing scorches or trips the burn warning. J D's spin: top it with sliced banana and a little warm peanut butter. Cheap brand picks: Supreme or Great Value long-grain rice (Walmart), Park Manor whole milk and Hill Country Fare honey (H-E-B), Great Value cinnamon (Walmart). Rough cost: about 60¢ a serving (estimate).",
+    "ingredients": [
+      {
+        "item": "long-grain white rice, rinsed",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "water",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "butter",
+        "qty": 1,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "salt",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "item": "whole milk",
+        "qty": 2.5,
+        "unit": "cups"
+      },
+      {
+        "item": "honey",
+        "qty": 0.33,
+        "unit": "cup"
+      },
+      {
+        "item": "ground cinnamon",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "vanilla extract",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "banana, sliced, for topping",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "item": "peanut butter, warmed, for topping (optional)",
+        "qty": 2,
+        "unit": "Tbsp"
+      }
+    ],
+    "steps": [
+      "Put the rinsed rice, water, butter and salt in the Instant Pot and stir once.",
+      "Lock the lid, set the valve to Sealing, and cook on High Pressure for 3 minutes.",
+      "Let the pressure release on its own for 10 minutes, then turn the valve to Venting to release the rest.",
+      "Stir in the milk, honey and cinnamon. Press Sauté (Normal) and cook, stirring often and scraping the bottom, until it bubbles and thickens, about 5 to 8 minutes.",
+      "Turn it off and stir in the vanilla. It thickens more as it cools.",
+      "Serve warm or cold, topped with banana slices and a drizzle of warm peanut butter.",
+      "Cool leftovers within 2 hours and refrigerate up to 4 days; stir in a splash of milk if it gets too thick."
+    ],
+    "tags": [
+      "dessert",
+      "snack",
+      "instant-pot",
+      "rice",
+      "bananas",
+      "honey",
+      "cheap",
+      "make-ahead",
+      "gluten-free",
+      "contains-dairy",
+      "contains-peanuts-optional"
+    ],
+    "sections": [
+      "Bachelor Sweets",
+      "Instant Pot"
+    ],
+    "seasoning": {
+      "base": "Honey, cinnamon, vanilla and a pinch of salt",
+      "tryThis": [
+        "a pinch of nutmeg",
+        "raisins stirred in with the milk",
+        "chocolate syrup on top like J D's Banana Peanut Butter Scoop",
+        "brown sugar instead of honey"
+      ],
+      "tip": "Don't put the milk in before pressure cooking; it can scorch. No Instant Pot? Simmer the rice in the water covered 15 to 18 minutes, then finish with the milk the same way. Skip the peanut butter for a peanut-free crew."
+    }
+  },
+  {
+    "id": "wingscrew-grilled-bacon-cheddar-potato-foil-packs",
+    "title": "WingsCrew Grilled Bacon Cheddar Potato Foil Packs",
+    "sourceUrl": null,
+    "inspiredBy": false,
+    "servings": 4,
+    "totalMinutes": 50,
+    "notes": "Our take: cubed russets with onion, garlic and Nature's Seasoning steam in foil on the grill, then get sharp cheddar and crispy bacon melted on top. We cook the bacon first so it's crisp and fully done. A cheap side next to ribeyes, fajita meat or grilled thighs. Cheap brand picks: Walmart 5-lb russet bag, Hill Country Fare bacon and butter (H-E-B), Great Value shredded sharp cheddar (Walmart). Rough cost: about $1.25 a serving (estimate).",
+    "ingredients": [
+      {
+        "item": "russet potatoes, scrubbed and cut into 3/4-inch cubes",
+        "qty": 2,
+        "unit": "lb"
+      },
+      {
+        "item": "yellow onion, chopped",
+        "qty": 0.5,
+        "unit": ""
+      },
+      {
+        "item": "garlic cloves, minced",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "item": "corn or olive oil",
+        "qty": 2,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "butter, cut into small pieces",
+        "qty": 2,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "Nature's Seasoning",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "black pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "bacon",
+        "qty": 6,
+        "unit": "slices"
+      },
+      {
+        "item": "shredded sharp cheddar",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "green onions, sliced (optional)",
+        "qty": 2,
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Heat the grill to medium-high, about 400°F.",
+      "Cook the bacon in a skillet or microwave until crisp, then crumble it.",
+      "Toss the potatoes, onion and garlic with the oil, Nature's Seasoning and pepper.",
+      "Tear off 4 large sheets of heavy-duty foil (or double up regular foil). Divide the potatoes among them, dot with butter, and fold into sealed packets.",
+      "Grill the packets over the heat, lid closed, about 25 to 30 minutes, flipping once halfway, until a fork slides easily into the potatoes. Open one carefully to check; the steam is hot.",
+      "Open the packets, sprinkle on the cheddar and bacon, and close the grill lid 2 to 3 minutes until the cheese melts.",
+      "Top with green onions. Refrigerate leftovers within 2 hours, up to 4 days, and reheat to 165°F."
+    ],
+    "tags": [
+      "side",
+      "grill",
+      "potatoes",
+      "bacon",
+      "cheese",
+      "cheap",
+      "gluten-free",
+      "contains-dairy"
+    ],
+    "sections": [
+      "Grill",
+      "Dinner"
+    ],
+    "seasoning": {
+      "base": "Nature's Seasoning, fresh garlic and black pepper, with light salt only if needed",
+      "tryThis": [
+        "sliced jalapeños in the packs",
+        "a spoon of sour cream or ranch on top",
+        "smoked paprika",
+        "diced ham instead of bacon"
+      ],
+      "tip": "Bacon and cheese bring salt, so don't add extra until you taste. No grill? Bake the packets on a sheet pan at 425°F for about 30 to 35 minutes."
+    }
+  },
+  {
+    "id": "wingscrew-instant-pot-ham-sharp-cheddar-mac",
+    "title": "WingsCrew Ham & Sharp Cheddar Mac (Instant Pot)",
+    "sourceUrl": null,
+    "inspiredBy": false,
+    "servings": 6,
+    "totalMinutes": 20,
+    "notes": "Our take: a pound of elbows cooks in plain water in 4 minutes, then evaporated milk and sharp cheddar make a creamy sauce with no flour. Diced ham makes it a full Bachelor meal for pennies. Cheap brand picks: Hill Country Fare elbow macaroni and evaporated milk (H-E-B) or Great Value (Walmart), Great Value shredded sharp cheddar, Hill Country Fare diced ham. Rough cost: about $1.25 a serving (estimate).",
+    "ingredients": [
+      {
+        "item": "elbow macaroni",
+        "qty": 1,
+        "unit": "lb"
+      },
+      {
+        "item": "water",
+        "qty": 4,
+        "unit": "cups"
+      },
+      {
+        "item": "butter",
+        "qty": 2,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "garlic cloves, minced (or 1 tsp garlic powder)",
+        "qty": 3,
+        "unit": ""
+      },
+      {
+        "item": "Nature's Seasoning",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "ground mustard (optional)",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "evaporated milk",
+        "qty": 1,
+        "unit": "12-oz can"
+      },
+      {
+        "item": "shredded sharp cheddar",
+        "qty": 3,
+        "unit": "cups"
+      },
+      {
+        "item": "diced cooked ham",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "black pepper",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "Put the macaroni, water, butter, garlic and Nature's Seasoning in the Instant Pot. Press the pasta down so it's under the water; don't stir it up from the bottom.",
+      "Lock the lid, set the valve to Sealing, and cook on High Pressure for 4 minutes.",
+      "Quick release the pressure in short bursts, then all the way, keeping your hand clear of the steam. If foam sputters, close the valve and wait a minute, then try again.",
+      "Stir well. Add the evaporated milk and ground mustard, then stir in the cheddar a handful at a time until smooth.",
+      "Stir in the ham and pepper. If it's thin, let it sit 2 to 3 minutes on Keep Warm; it thickens fast.",
+      "Refrigerate leftovers within 2 hours, up to 4 days. Reheat to 165°F with a splash of milk."
+    ],
+    "tags": [
+      "dinner",
+      "lunch",
+      "instant-pot",
+      "pasta",
+      "ham",
+      "cheese",
+      "bachelor",
+      "cheap",
+      "kid-friendly",
+      "contains-wheat",
+      "contains-dairy"
+    ],
+    "sections": [
+      "Instant Pot",
+      "Bachelor Meals",
+      "Dinner"
+    ],
+    "seasoning": {
+      "base": "Nature's Seasoning, fresh garlic, black pepper and a little ground mustard",
+      "tryThis": [
+        "a can of Ro-Tel stirred in at the end",
+        "crumbled bacon instead of ham",
+        "a dash of hot sauce",
+        "frozen peas or broccoli stirred in at the end to heat through"
+      ],
+      "tip": "Ham and cheese are salty, so skip added salt and taste first. No Instant Pot? Boil the elbows in salted water, drain, and make the sauce in the pot on low heat."
+    }
   }
 ]
