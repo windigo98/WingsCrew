@@ -1,8 +1,8 @@
 // WingsCrew Clothing. One card per item, rendered into [data-merch="<audience>"].
 //
 // status is the only switch for the "Opening soon" label.
-//   "coming soon" — checkout is not taking payments. The homepage Shop link,
-//                   the hero line, and every clothing card say "Opening soon".
+//   "coming soon" — checkout is not taking payments. The hero line and every
+//                   clothing card say "Opening soon".
 //   "live"        — Printify is taking payments. That label comes off.
 // Change this one line when payments go live. Leave the collection URLs alone.
 //
