@@ -995,6 +995,11 @@ h1 {
   line-height: 1.5;
 }
 
+.catalog-page .lede.printables-intro {
+  margin-top: 1.15rem;
+  margin-bottom: 0;
+}
+
 .printables-intro a {
   color: var(--cream);
   text-underline-offset: 0.3rem;
