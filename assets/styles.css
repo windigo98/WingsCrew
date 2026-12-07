@@ -597,7 +597,8 @@ h1 {
   text-decoration: none;
 }
 
-.about-page h1 {
+.about-page h1,
+.catalog-page h1 {
   max-width: 11ch;
   font-size: clamp(2.5rem, 11vw, 4.4rem);
   line-height: 0.95;

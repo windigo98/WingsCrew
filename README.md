@@ -34,19 +34,19 @@ WingsCrew Clothing is on Printify. Payments are on, so the shop is live and `sta
 
 | `status` | What people see |
 | --- | --- |
-| `"coming soon"` | **Opening soon** on the homepage Shop link, the hero line, and each clothing card |
-| `"live"` | The Opening soon label comes off. The homepage link reads **Shop**, cards are labeled **Shop**, and the hero says WingsCrew Clothing is open |
+| `"coming soon"` | **Opening soon** on the hero line and each clothing card |
+| `"live"` | The Opening soon label comes off. Cards are labeled **Shop**, and the hero says WingsCrew Clothing is open |
 
-The homepage **Shop** link and the homepage Shop card open the [Clean collection](https://wingscrew-clothing.printify.me/collection/clean) in a new tab. The `/21plus/` Shop card opens the [21+ collection](https://wingscrew-clothing.printify.me/collection/21) in a new tab. Its blurb is adult-humor tees and more.
+The homepage **Shirts** link opens [`/shirts/`](shirts/index.html). That page’s Shop card opens the [Clean collection](https://wingscrew-clothing.printify.me/collection/clean) in a new tab. The `/21plus/` Shop card opens the [21+ collection](https://wingscrew-clothing.printify.me/collection/21) in a new tab. Its blurb is adult-humor tees and more.
 
 Do not link the 21+ collection, or the store’s full product list (`https://wingscrew-clothing.printify.me` with no collection), from the homepage or any other non-21+ page. The Clean entry uses `audience: "clean"` and renders into `data-merch="clean"`. The 21+ entry uses `audience: "adult"` and renders only into `data-merch="adult"` on `/21plus/`.
 
 
 ## Printables
 
-WingsCrew Printables is the Payhip coloring-book shop. The homepage has a **Printables** section under Clothing, with one card per live book plus the Christmas bundle. Each card opens its Payhip page in a new tab.
+WingsCrew Printables is the Payhip coloring-book shop. The homepage **Printables** link opens [`/printables/`](printables/index.html), which lists one card per live book plus the Christmas bundle. Each card opens its Payhip page in a new tab. Old links to `/#printables` still land on the short homepage teaser.
 
-Add or edit a book in [`assets/printables.js`](assets/printables.js). Cover images are webp files in [`assets/printables/`](assets/printables/). The header **Printables** link jumps to `#printables`. Leave the **Shop** link pointing at the Printify clothing store.
+Add or edit a book in [`assets/printables.js`](assets/printables.js). Cover images are webp files in [`assets/printables/`](assets/printables/). The header **Printables** link goes to `/printables/`. The header **Shirts** link goes to `/shirts/`.
 
 The footer already has “© 2026 WingsCrew. All rights reserved.”
 

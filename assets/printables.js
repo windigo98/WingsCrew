@@ -1,5 +1,5 @@
-// WingsCrew Printables on Payhip. The homepage renders one card per entry
-// into [data-printables].
+// WingsCrew Printables on Payhip. The printables page renders one card per
+// entry into [data-printables].
 //
 // name   Card title
 // blurb  One line under the title
@@ -14,6 +14,17 @@
 window.WINGS_PRINTABLES = {
   storeUrl: "https://payhip.com/WingsCrewPrintables",
   items: [
+    {
+      name: "Honk Honk Hugs",
+      blurb: "Kids truck coloring book.",
+      price: "$5.99 printable PDF",
+      url: "https://payhip.com/b/6xM75",
+      image: "assets/printables/honk-honk-hugs.webp",
+      imageWidth: 800,
+      imageHeight: 600,
+      alt: "Honk Honk Hugs coloring book cover",
+      badge: "New",
+    },
     {
       name: "Dino Cuddle Friends",
       blurb: "30 busy, happy kawaii dinosaur scenes with bold, easy outlines for ages 3 to 6. Letter + A4 printable PDFs.",
@@ -127,6 +138,16 @@ window.WINGS_PRINTABLES = {
     return src;
   }
 
+  // Cards store a root-relative assets/ path. From /printables/ that path
+  // has to step up one folder, including on a project-site prefix.
+  function coverSrc(src) {
+    var path = window.location.pathname || "/";
+    if (/\/printables(?:\/(?:index\.html)?)?$/.test(path)) {
+      return "../" + src;
+    }
+    return src;
+  }
+
   function printablesList() {
     var items = printablesRecord().items;
     if (!Array.isArray(items)) return [];
@@ -156,7 +177,7 @@ window.WINGS_PRINTABLES = {
     if (item.image) {
       img =
         '<img class="printables-cover" src="' +
-        escapeHtml(item.image) +
+        escapeHtml(coverSrc(item.image)) +
         '"' +
         (item.imageWidth ? ' width="' + item.imageWidth + '"' : "") +
         (item.imageHeight ? ' height="' + item.imageHeight + '"' : "") +
