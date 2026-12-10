@@ -272,7 +272,7 @@ function scr_onboard(step){
   if(step===1)return Object.assign(base,{name:'Welcome',portal:{size:'home',world:'fantasy',inner:plantSVG,dim:true},
     guide:'This is the first step. Tap Next when you are ready.',
     body:`<div class="card" style="text-align:center"><span class="steptag">Your keep begins</span><h1>Welcome to Highkeep</h1>
-    <p style="font-size:1.25rem">I'll guide you one step at a time.</p><p class="muted">Highkeep holds your lists and reminders, and grows a palace as you go. Nothing is ever lost if you stop.</p></div>`,
+    <p style="font-size:1.15rem">Highkeep helps you remember everyday things, follow simple routines, and enjoy gentle memory games, all at your own pace.</p><p style="font-size:1.25rem">I'll guide you one step at a time.</p><p class="muted">Highkeep holds your lists and reminders, and grows a palace as you go. Nothing is ever lost if you stop.</p></div>`,
     next:()=>nav(2),nextLabel:'Let\u2019s begin'});
   if(step===2){const o=[['me','Myself','person','I want help remembering'],['care','Someone I care for','heart','A parent, partner or friend'],['child','A child','child','Picture routines and calm steps']];
     return Object.assign(base,{name:'Who is this for?',portal:portal({title:'Who is this for?'}),guide:'Tap the one that fits, then tap Next.',
