@@ -15,6 +15,17 @@ window.WINGS_PRINTABLES = {
   storeUrl: "https://payhip.com/WingsCrewPrintables",
   items: [
     {
+      name: "WingsCrew Kids Coloring Bundle",
+      blurb: "Dino Cuddle Friends + Honk Honk Hugs in one download. 60 coloring pages, Letter + A4 PDFs.",
+      price: "$9.99 printable PDF",
+      url: "https://payhip.com/b/vy31N",
+      image: "assets/printables/kids-coloring-bundle.webp",
+      imageWidth: 800,
+      imageHeight: 800,
+      alt: "WingsCrew Kids Coloring Bundle cover with dinosaurs and trucks",
+      badge: "New",
+    },
+    {
       name: "Honk Honk Hugs",
       blurb: "Kids truck coloring book.",
       price: "$5.99 printable PDF",
