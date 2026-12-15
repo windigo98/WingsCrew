@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1f3a5f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="My Library">
+<title>My Library</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#/" id="brand">📚 <span>My Library</span></a>
+    <div class="search-wrap">
+      <input id="q" type="search" placeholder="Search your library…" autocomplete="off" autocorrect="off" enterkeyhint="search" aria-label="Search your library">
+      <button id="qclear" class="qclear" type="button" aria-label="Clear search" hidden>✕</button>
+    </div>
+  </div>
+  <div class="demo-banner" id="demoBanner" hidden></div>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer class="foot">
+  <p id="footNote"></p>
+  <p>© 2026 WingsCrew. All rights reserved.</p>
+</footer>
+<script src="data/library.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

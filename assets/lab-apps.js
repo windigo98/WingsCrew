@@ -54,4 +54,11 @@ window.WINGS_LAB = [
     blurb: "No build to open yet.",
     status: "coming soon",
   },
+  {
+    group: "progress",
+    name: "Library app demo",
+    blurb: "Preview of J D's private library browser, with example items only.",
+    status: "live",
+    url: "/crew-lab/library-demo/",
+  },
 ];
