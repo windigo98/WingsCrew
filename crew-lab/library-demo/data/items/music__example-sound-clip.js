@@ -1,0 +1,1 @@
+window.LIBRARY_ITEM({"id":"music/example-sound-clip","markdown":"# Short sound clip (example)\n\nUse the **Audio** player above to play a two-second tone made for this demo.\n","files":{"images":[],"audio":[{"path":"audio/example-tone.wav","size":88244}],"pdfs":[],"others":[]},"license":"Example content written for this demo."});
