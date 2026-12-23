@@ -15,6 +15,17 @@ window.WINGS_PRINTABLES = {
   storeUrl: "https://payhip.com/WingsCrewPrintables",
   items: [
     {
+      name: "WingsCrew Printables Free Sampler",
+      blurb: "Try before you buy! 8 free kawaii coloring pages from 4 WingsCrew books (Dinosaurs, Trucks, Unicorns & Christmas). Printable US Letter + A4 PDFs.",
+      price: "Free ($0)",
+      url: "https://payhip.com/b/8xOYQ",
+      image: "assets/printables/free-sampler.webp",
+      imageWidth: 800,
+      imageHeight: 1035,
+      alt: "WingsCrew Printables Free Sampler cover with dinosaur, truck, unicorn, and Christmas coloring books",
+      badge: "Free",
+    },
+    {
       name: "WingsCrew Kids Coloring Bundle",
       blurb: "Dino Cuddle Friends + Honk Honk Hugs in one download. 60 coloring pages, Letter + A4 PDFs.",
       price: "$9.99 printable PDF",
