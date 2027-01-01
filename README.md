@@ -44,9 +44,15 @@ Do not link the 21+ collection, or the store’s full product list (`https://win
 
 ## Printables
 
-WingsCrew Printables is the Payhip coloring-book shop. The homepage **Printables** link opens [`/printables/`](printables/index.html), which lists one card per live book plus the Christmas bundle. Each card opens its Payhip page in a new tab. Old links to `/#printables` still land on the short homepage teaser.
+WingsCrew Printables is the Payhip coloring-book shop. The homepage **Printables** link opens [`/printables/`](printables/index.html), which lists one card per live book plus the Christmas bundle. Each card opens that book's page on wingscrew.com. A small **Buy on Payhip** link stays on the card. Old links to `/#printables` still land on the short homepage teaser.
 
-Add or edit a book in [`assets/printables.js`](assets/printables.js). Cover images are webp files in [`assets/printables/`](assets/printables/). The header **Printables** link goes to `/printables/`. The header **Shirts** link goes to `/shirts/`.
+Each book has its own page, such as [`/printables/dino-cuddle-friends/`](printables/dino-cuddle-friends/index.html). Those pages show the cover, price, description, and a Payhip buy button. Feed cover images live in [`assets/feed/`](assets/feed/).
+
+Add or edit a book in [`assets/printables.js`](assets/printables.js). Cover images on the catalog cards are webp files in [`assets/printables/`](assets/printables/). The header **Printables** link goes to `/printables/`. The header **Shirts** link goes to `/shirts/`.
+
+Family-friendly shirts from the Clean collection also have pages under [`/shirts/`](shirts/index.html). Checkout stays on WingsCrew Clothing.
+
+The footer links to [`/refund-policy/`](refund-policy/index.html), [`/contact/`](contact/index.html), and [`/privacy/`](privacy/index.html).
 
 The footer already has “© 2026 WingsCrew. All rights reserved.”
 
