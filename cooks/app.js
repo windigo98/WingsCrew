@@ -450,6 +450,55 @@
     );
   }
 
+
+  /* Instacart button (recipe view only).
+     INSTACART_AFFILIATE_LINK is a placeholder. Leave it empty until J D's Instacart
+     affiliate application is approved and Impact gives a tracking link.
+     - Empty: the button opens a plain Instacart search for the recipe's ingredients.
+     - Set to an approved Impact tracking link: the button uses that link instead.
+       If the link ends with "u=" (Impact deep link), the plain search URL is added after it.
+     No API keys or secrets belong here; this file is public. */
+  var INSTACART_AFFILIATE_LINK = "";
+  var INSTACART_SEARCH = "https://www.instacart.com/store/s?k=";
+
+  function instacartQuery(recipe) {
+    var names = [];
+    var seen = {};
+    P.requiredParts(recipe).forEach(function (part) {
+      var name = String(part.label || "").trim();
+      var key = name.toLowerCase();
+      if (!name || seen[key] || /^(on hand|ice|water)$/i.test(name)) return;
+      seen[key] = true;
+      names.push(name);
+    });
+    if (!names.length && recipe && recipe.title) {
+      names.push(String(recipe.title).replace(/^WingsCrew\s+/i, ""));
+    }
+    return names.slice(0, 6).join(" ");
+  }
+
+  function instacartHref(recipe) {
+    var search = INSTACART_SEARCH + encodeURIComponent(instacartQuery(recipe));
+    var link = String(INSTACART_AFFILIATE_LINK || "").trim();
+    if (!/^https:\/\//i.test(link)) return search;
+    return /[?&]u=$/.test(link) ? link + encodeURIComponent(search) : link;
+  }
+
+  function instacartButton(recipe) {
+    var tracked = /^https:\/\//i.test(String(INSTACART_AFFILIATE_LINK || "").trim());
+    return (
+      '<div class="instacart-row">' +
+      '<a class="instacart-btn" href="' + escapeHtml(instacartHref(recipe)) +
+      '" target="_blank" rel="noopener noreferrer' + (tracked ? " sponsored" : "") +
+      '" data-instacart="' + (tracked ? "affiliate" : "search") + '">' +
+      "Get these ingredients on Instacart</a>" +
+      (tracked
+        ? '<p class="instacart-note">WingsCrew earns a commission on Instacart orders placed through this button.</p>'
+        : "") +
+      "</div>"
+    );
+  }
+
   function detailView(id) {
     var recipe = recipeById(id);
     if (!recipe) {
@@ -494,7 +543,8 @@
       seasoningHtml(recipe) +
       notes +
       '<div class="actions">' + cook + pickButton(recipe.id) + "</div>" +
-      '<section class="block"><h2>Ingredients</h2><ul class="ingredients">' + ingredients + "</ul></section>" +
+      '<section class="block"><h2>Ingredients</h2><ul class="ingredients">' + ingredients + "</ul>" +
+      instacartButton(recipe) + "</section>" +
       steps +
       "</article>"
     );
