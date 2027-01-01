@@ -7229,5 +7229,847 @@
       ],
       "tip": "Ham and cheese are salty, so skip added salt and taste first. No Instant Pot? Boil the elbows in salted water, drain, and make the sauce in the pot on low heat."
     }
+  },
+  {
+    "id": "wingscrew-grilled-honey-pb-banana-boats",
+    "title": "WingsCrew Grilled Honey Peanut Butter Banana Boats",
+    "sourceUrl": null,
+    "inspiredBy": false,
+    "servings": 4,
+    "totalMinutes": 15,
+    "notes": "Our take: split bananas right in the peel, stuff them with peanut butter, honey and cinnamon, wrap in foil and let the grill turn them warm and gooey. A cheap dessert while the grill is still hot from ribeyes, fajita meat or thighs. J D's spin: a pinch of salt on top to make the honey and peanut butter pop. Cheap brand picks: bananas (H-E-B or Walmart, sold by the pound), Hill Country Fare creamy peanut butter and honey (H-E-B), Great Value semi-sweet chocolate chips and cinnamon (Walmart). Rough cost: about 50¢ a boat (estimate).",
+    "ingredients": [
+      {
+        "item": "ripe bananas, unpeeled",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "item": "creamy peanut butter",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "item": "honey",
+        "qty": 2,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "ground cinnamon",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "semi-sweet chocolate chips (optional)",
+        "qty": 2,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "salt",
+        "qty": 1,
+        "unit": "pinch"
+      }
+    ],
+    "steps": [
+      "Heat the grill to medium, about 350 to 400°F. Tear off 4 squares of foil, about 12 inches each.",
+      "Lay each banana on its side, curve up. Cut a slit down the length through the top peel and into the fruit, but not through the bottom peel. Gently pull the slit open to make a pocket.",
+      "Spoon 1 Tbsp peanut butter into each pocket, then drizzle with honey and sprinkle with cinnamon. Add a few chocolate chips if you like.",
+      "Set each banana on a foil square and fold the foil up and around it, leaving the top loosely tented so the filling doesn't stick to the foil.",
+      "Grill with the lid closed until the banana is soft and the filling is melty, about 5 to 8 minutes.",
+      "Open carefully (steam and the filling are very hot), add a tiny pinch of salt, and eat straight from the peel with a spoon."
+    ],
+    "tags": [
+      "dessert",
+      "snack",
+      "grill",
+      "bananas",
+      "peanut-butter",
+      "honey",
+      "cheap",
+      "quick",
+      "gluten-free",
+      "contains-peanuts",
+      "contains-dairy-optional"
+    ],
+    "sections": [
+      "Bachelor Sweets",
+      "Grill"
+    ],
+    "seasoning": {
+      "base": "Honey, cinnamon and a pinch of salt",
+      "tryThis": [
+        "crushed vanilla wafers on top for crunch",
+        "mini marshmallows with the chocolate chips (s'mores style)",
+        "a drizzle of chocolate syrup like J D's Banana Peanut Butter Scoop",
+        "a spoon of vanilla ice cream on top"
+      ],
+      "tip": "No grill? Bake the foil-wrapped boats at 400°F for 8 to 10 minutes. Use bananas that are yellow with a few brown spots; green ones stay firm. Skip the chocolate chips to keep it dairy-free, and swap sunflower butter for a peanut-free crew."
+    }
+  },
+  {
+    "id": "wingscrew-instant-pot-fajita-beef-rice-bowls",
+    "title": "WingsCrew Fajita Beef & Rice Bowls (Instant Pot)",
+    "sourceUrl": null,
+    "inspiredBy": false,
+    "servings": 6,
+    "totalMinutes": 40,
+    "notes": "Our take: brown pre-seasoned fajita meat with peppers and onion, then cook the rice right on top under pressure so dinner is one pot and the rice soaks up all the fajita flavor. Pinto beans stretch the meat so one pack feeds the whole crew. J D's spin: Nature's Seasoning and garlic, light on salt because store fajita meat is already salty. Cheap brand picks: Hill Country Fare Seasoned Beef for Fajitas and Hill Country Fare pinto beans (H-E-B), Great Value long-grain rice and Great Value diced tomatoes with green chilies (Walmart), Great Value shredded sharp cheddar (Walmart). Rough cost: about $2.30 a serving (estimate).",
+    "ingredients": [
+      {
+        "item": "seasoned beef for fajitas, cut into thin bite-size strips",
+        "qty": 1.5,
+        "unit": "lb"
+      },
+      {
+        "item": "corn or olive oil",
+        "qty": 1,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "yellow onion, sliced",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "item": "bell peppers, sliced",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "item": "garlic cloves, minced",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "item": "Nature's Seasoning",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "ground cumin",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "low-sodium chicken or beef broth",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "long-grain white rice, rinsed",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "can diced tomatoes with green chilies (10 oz), undrained",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "item": "can pinto beans (15 oz), drained and rinsed",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "item": "shredded sharp cheddar, for topping",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "lime, cut in wedges, plus salsa or sour cream for topping",
+        "qty": 1,
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Press Sauté (More/High) and add the oil. Brown the beef strips in 2 batches, about 2 to 3 minutes each, and move them to a plate.",
+      "Add the onion and peppers and cook 2 minutes. Stir in the garlic, Nature's Seasoning and cumin for 30 seconds.",
+      "Pour in the broth and scrape the bottom really well so nothing is stuck (this prevents the Burn warning). Turn off Sauté and return the beef and its juices.",
+      "Sprinkle the rinsed rice over the top and gently press it under the liquid. Pour the tomatoes over the rice. Do not stir.",
+      "Lock the lid, set the valve to Sealing, and cook on High Pressure for 4 minutes. Let the pressure release on its own for 10 minutes, then turn the valve to Venting.",
+      "Stir in the pinto beans and let them warm 2 to 3 minutes with the lid on. Fluff, taste, and add salt only if needed.",
+      "Serve in bowls topped with sharp cheddar, a squeeze of lime, and salsa or sour cream.",
+      "Cool leftovers within 2 hours and refrigerate up to 4 days. Reheat until steaming hot, with a splash of water."
+    ],
+    "tags": [
+      "dinner",
+      "lunch",
+      "instant-pot",
+      "fajitas",
+      "beef",
+      "rice",
+      "beans",
+      "one-pot",
+      "meal-prep",
+      "cheap",
+      "contains-dairy",
+      "check-labels-gluten"
+    ],
+    "sections": [
+      "Instant Pot",
+      "Bachelor Meals",
+      "Dinner"
+    ],
+    "seasoning": {
+      "base": "Nature's Seasoning, garlic, cumin, light salt",
+      "tryThis": [
+        "chicken thighs instead of beef, cut in strips (cook to 165°F; same pressure time)",
+        "a spoon of chili powder or a chopped jalapeño with the garlic",
+        "roll leftovers in flour tortillas for burritos",
+        "top with fresh cilantro and sliced green onion"
+      ],
+      "tip": "Most store fajita meat comes pre-seasoned and salty, so taste before adding any salt. If you see the Burn warning, cancel, release pressure, scrape the bottom, add 1/4 cup water and restart. Check broth and seasoned-meat labels if anyone needs gluten-free."
+    }
+  },
+  {
+    "id": "wingscrew-bacon-sharp-cheddar-jalapeno-cornbread",
+    "title": "WingsCrew Bacon, Sharp Cheddar & Jalapeño Cornbread",
+    "sourceUrl": null,
+    "inspiredBy": false,
+    "servings": 9,
+    "totalMinutes": 35,
+    "notes": "Our take: two cheap boxes of corn muffin mix get loaded up with crispy bacon, sharp cheddar, corn and jalapeño for a big pan of cornbread that's almost a meal by itself. Great next to chili, bean soup or anything off the grill. J D's spin: a pinch of garlic powder and Nature's Seasoning in the batter, and a honey-butter brush on top. Cheap brand picks: Jiffy or Great Value corn muffin mix (Walmart), Hill Country Fare bacon and whole kernel corn (H-E-B), Great Value shredded sharp cheddar (Walmart). Rough cost: about 55¢ a piece (estimate).",
+    "ingredients": [
+      {
+        "item": "corn muffin mix (8.5 oz boxes)",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "item": "eggs",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "item": "milk",
+        "qty": 0.67,
+        "unit": "cup"
+      },
+      {
+        "item": "bacon",
+        "qty": 6,
+        "unit": "slices"
+      },
+      {
+        "item": "shredded sharp cheddar, divided",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "can whole kernel corn (15 oz), well drained",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "item": "jalapeño, seeded and finely chopped",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "item": "garlic powder",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "item": "Nature's Seasoning",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "item": "butter, melted, for topping",
+        "qty": 1,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "honey, for topping",
+        "qty": 1,
+        "unit": "Tbsp"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 400°F. Grease a 9-inch square pan or a 10-inch cast-iron skillet.",
+      "Cook the bacon until crisp, drain on paper towels, and crumble.",
+      "In a bowl, stir the muffin mix, eggs and milk until just combined (a few lumps are fine). Let it rest 3 minutes.",
+      "Fold in the corn, jalapeño, garlic powder, Nature's Seasoning, most of the bacon and 3/4 cup of the cheddar.",
+      "Spread the batter in the pan and top with the rest of the bacon and cheddar.",
+      "Bake until golden and a toothpick in the center comes out clean, about 22 to 28 minutes.",
+      "Mix the melted butter and honey and brush it over the top. Cool 5 minutes, then cut into 9 squares.",
+      "Refrigerate leftovers within 2 hours, up to 4 days; warm in the microwave about 20 seconds."
+    ],
+    "tags": [
+      "side",
+      "baking",
+      "bacon",
+      "sharp-cheese",
+      "eggs",
+      "honey",
+      "cheap",
+      "make-ahead",
+      "contains-gluten",
+      "contains-eggs",
+      "contains-dairy"
+    ],
+    "sections": [
+      "Baking",
+      "Lunch",
+      "Dinner"
+    ],
+    "seasoning": {
+      "base": "Garlic powder, a pinch of Nature's Seasoning, honey butter on top",
+      "tryThis": [
+        "diced ham instead of bacon",
+        "pepper jack instead of sharp cheddar for more heat",
+        "skip the jalapeño and add 1 Tbsp sugar for a sweeter kid-friendly pan",
+        "bake in a greased muffin tin at 400°F for 15 to 18 minutes for grab-and-go muffins"
+      ],
+      "tip": "Drain the corn well or the middle stays gummy. Leave a few jalapeño seeds in if you like it hot, and wash your hands after chopping. Most corn muffin mixes contain wheat, and some contain lard, so check the box if that matters to your crew."
+    }
+  },
+  {
+    "id": "wingscrew-pb-honey-banana-nice-cream",
+    "title": "WingsCrew Peanut Butter Honey Banana Nice Cream",
+    "sourceUrl": null,
+    "inspiredBy": false,
+    "servings": 4,
+    "totalMinutes": 10,
+    "notes": "Our take: frozen ripe bananas blended with peanut butter, honey, cinnamon and a splash of milk into creamy soft-serve — no ice cream maker, no refined sugar, and ready in minutes once bananas are frozen. J D's spin: a tiny pinch of salt and warm cinnamon to bring out the peanut butter and honey. Cheap brand picks: bananas (Walmart, ~$0.20 each), Hill Country Fare creamy peanut butter and clover honey (H-E-B), Park Manor whole milk (H-E-B), Great Value ground cinnamon (Walmart). Rough cost: about 40¢ a serving (estimate).",
+    "ingredients": [
+      {
+        "item": "ripe bananas, peeled, sliced into coins and frozen solid (Walmart)",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "item": "creamy peanut butter (Hill Country Fare)",
+        "qty": 3,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "honey (Hill Country Fare)",
+        "qty": 1,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "milk, plus 1 Tbsp more if needed to blend (Park Manor)",
+        "qty": 2,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "ground cinnamon (Great Value)",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "vanilla extract (Alcirelli)",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "item": "salt (light pinch)",
+        "qty": 1,
+        "unit": "pinch"
+      }
+    ],
+    "steps": [
+      "Prep ahead: slice 4 spotty ripe bananas into 1/2-inch coins, spread on a lined plate or in a zip bag, and freeze solid (at least 4 hours or overnight).",
+      "Let the frozen banana slices sit on the counter 3 to 5 minutes so they blend smoothly without stalling your blender or food processor.",
+      "Add the frozen bananas, peanut butter, honey, 2 Tbsp milk, cinnamon, vanilla and pinch of salt to a food processor or high-speed blender.",
+      "Pulse and blend 1 to 2 minutes, scraping down the sides once or twice, until completely smooth and thick like soft-serve. Add 1 Tbsp more milk only if the blades stall.",
+      "Scoop and eat right away for soft-serve texture, or transfer to a freezer-safe container and freeze 30 to 45 minutes for firmer scoops. Keeps up to 2 weeks frozen (let sit 5 to 10 minutes before scooping)."
+    ],
+    "tags": [
+      "dessert",
+      "snack",
+      "no-cook",
+      "bananas",
+      "peanut-butter",
+      "honey",
+      "cheap",
+      "quick",
+      "healthy",
+      "gluten-free",
+      "contains-peanut",
+      "contains-dairy"
+    ],
+    "sections": [
+      "Bachelor Sweets",
+      "Bachelor Meals"
+    ],
+    "seasoning": {
+      "base": "Honey, cinnamon, vanilla and a light pinch of salt",
+      "tryThis": [
+        "1 Tbsp unsweetened cocoa powder for chocolate-peanut-butter soft-serve",
+        "a handful of crushed vanilla wafers or chocolate chips folded in at the end",
+        "a swirl of extra peanut butter and honey on top"
+      ],
+      "tip": "Freeze overripe spotty bananas whenever a bunch starts turning brown so you always have a 5-minute sweet ready. Swap milk for water or oat/almond milk to keep it dairy-free, or use sunflower butter for a peanut-free crew."
+    }
+  },
+  {
+    "id": "wingscrew-grilled-ribeye-potato-skewers",
+    "title": "WingsCrew Grilled Ribeye & Potato Skewers",
+    "sourceUrl": null,
+    "inspiredBy": false,
+    "servings": 4,
+    "totalMinutes": 35,
+    "notes": "Our take: stretch 1 lb of ribeye across 4 hearty skewers with par-cooked russet potato cubes, bell peppers and yellow onion so every bite has charred steak, tender potatoes and crisp veggies at a fraction of a full steakhouse plate. J D's spin: Nature's Seasoning plus fresh garlic butter brushed on right off the grill and light added salt. Cheap brand picks: H-E-B USDA Select Boneless Beef Ribeye Value Pack, Fresh Whole Russet Potatoes 5 lb bag (Walmart), Fresh Green Bell Peppers, Yellow Onions, Fresh Garlic, Hill Country Fare salted butter and Morton Nature's Seasons (H-E-B). Rough cost: about $3.95 a skewer (estimate, using value-pack ribeye).",
+    "ingredients": [
+      {
+        "item": "boneless ribeye steak, cut into 1-inch cubes (H-E-B Value Pack)",
+        "qty": 1,
+        "unit": "lb"
+      },
+      {
+        "item": "russet potatoes, scrubbed and cut into 1-inch cubes (Walmart 5 lb bag)",
+        "qty": 1.5,
+        "unit": "lb"
+      },
+      {
+        "item": "green bell peppers, cut into 1-inch squares (H-E-B)",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "item": "yellow onion, cut into 1-inch chunks (H-E-B)",
+        "qty": 1,
+        "unit": "medium"
+      },
+      {
+        "item": "olive oil (Hill Country Fare)",
+        "qty": 2,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "Nature's Seasoning (Morton), divided",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "garlic cloves, minced (H-E-B)",
+        "qty": 3,
+        "unit": ""
+      },
+      {
+        "item": "salted butter, melted (Hill Country Fare)",
+        "qty": 2,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "black pepper",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      "If using wooden skewers, soak 4 to 8 skewers in water for 30 minutes so they don't burn. Heat the grill to medium-high, about 400 to 450°F, and oil the grates.",
+      "Put the potato cubes in a microwave-safe bowl with 2 Tbsp water, cover loosely, and microwave 5 to 6 minutes until just fork-tender (still firm enough to hold on a skewer). Drain well and pat dry.",
+      "Toss the ribeye cubes, par-cooked potatoes, bell peppers and onion in a big bowl with the olive oil, 1 tsp Nature's Seasoning and black pepper.",
+      "Thread onto skewers, alternating steak, potato, pepper and onion, leaving a tiny gap between pieces so heat hits all sides evenly.",
+      "Grill 8 to 10 minutes total, turning every 2 to 3 minutes, until the potatoes and veggies are lightly charred and the steak reaches your preferred doneness (USDA recommends at least 145°F internal temperature with a 3-minute rest for whole-muscle beef).",
+      "Stir the minced garlic and remaining 1/2 tsp Nature's Seasoning into the melted butter. Brush over the hot skewers as soon as they come off the grill, rest 3 to 5 minutes, and serve. Leftovers keep 3 to 4 days in the fridge; reheat to 165°F."
+    ],
+    "tags": [
+      "dinner",
+      "grill",
+      "ribeye",
+      "potatoes",
+      "high-protein",
+      "gluten-free",
+      "contains-dairy"
+    ],
+    "sections": [
+      "Grill",
+      "Dinner"
+    ],
+    "seasoning": {
+      "base": "Nature's Seasoning, fresh garlic butter and black pepper (light salt — Nature's Seasoning already has salt)",
+      "tryThis": [
+        "a squeeze of fresh lime juice right after brushing with garlic butter",
+        "swap ribeye for sirloin or fajita beef chunks to drop the cost under $2.50 a serving",
+        "a pinch of chili powder and cumin for Tex-Mex steak skewers"
+      ],
+      "tip": "Par-cooking the potatoes in the microwave is the whole trick — raw potatoes stay hard while ribeye overcooks. No grill? Broil on a foil-lined sheet pan 4 to 5 inches from the heat, 4 to 5 minutes per side. Skip the butter and use olive oil + garlic to keep it dairy-free."
+    }
+  },
+  {
+    "id": "wingscrew-instant-pot-honey-garlic-chicken-thighs",
+    "title": "WingsCrew Honey Garlic Chicken Thighs & Green Beans (Instant Pot)",
+    "sourceUrl": null,
+    "inspiredBy": false,
+    "servings": 4,
+    "totalMinutes": 30,
+    "notes": "Our take: tender boneless chicken thighs pressure-cooked in a sweet-savory honey garlic broth, then glazed with a quick cornstarch slurry while frozen green beans steam right in the hot sauce — one pot, zero mushy veggies, and great over white rice. J D's spin: extra fresh garlic, Nature's Seasoning on the chicken, less-sodium soy sauce and light salt. Cheap brand picks: Freshness Guaranteed Boneless Skinless Chicken Thighs (Walmart) or Hill Country Fare (H-E-B), Hill Country Fare Clover Honey and Less Sodium Soy Sauce (H-E-B), Great Value Chicken Broth (Walmart), H-E-B Frozen Steamable Cut Green Beans ($0.96). Rough cost: about $2.10 a serving (estimate, before rice).",
+    "ingredients": [
+      {
+        "item": "boneless skinless chicken thighs, trimmed (Walmart Freshness Guaranteed or H-E-B)",
+        "qty": 1.5,
+        "unit": "lb"
+      },
+      {
+        "item": "Nature's Seasoning (Morton)",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "olive oil (Hill Country Fare)",
+        "qty": 1,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "chicken broth, low-sodium or gluten-free (Great Value)",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "item": "honey (Hill Country Fare)",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "item": "less-sodium soy sauce (Hill Country Fare)",
+        "qty": 3,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "garlic cloves, minced (H-E-B)",
+        "qty": 5,
+        "unit": ""
+      },
+      {
+        "item": "apple cider vinegar or white vinegar",
+        "qty": 1,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "cornstarch (Hill Country Fare)",
+        "qty": 1.5,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "cold water (for slurry)",
+        "qty": 2,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "frozen cut green beans (H-E-B, 12 oz bag)",
+        "qty": 12,
+        "unit": "oz"
+      }
+    ],
+    "steps": [
+      "Pat the chicken thighs dry and season both sides with Nature's Seasoning.",
+      "Set a 6-quart Instant Pot to Sauté (Normal). Add the olive oil and sear the thighs 2 minutes per side just for color (work in two batches if needed). Hit Cancel and transfer chicken to a plate.",
+      "Pour in the chicken broth and scrape up every browned bit from the bottom with a wooden spoon so the pot won't trigger a Burn notice.",
+      "Whisk in the honey, soy sauce, minced garlic and vinegar. Return the chicken thighs and any plate juices to the pot in a single layer.",
+      "Lock the lid, set the valve to Sealing, and cook on Manual / High Pressure for 8 minutes. Let pressure release naturally for 5 minutes, then quick-release the rest. Check that chicken reaches at least 165°F (thighs are extra tender around 175 to 185°F).",
+      "Transfer the chicken to a warm plate. Hit Sauté (Normal), whisk the cornstarch and cold water into a smooth slurry, and stir it into the bubbling sauce along with the frozen green beans.",
+      "Simmer 3 to 4 minutes, stirring often, until the sauce turns glossy and thick and the green beans are bright green and tender-crisp. Hit Cancel, return the chicken to coat in the glaze, and serve solo or over white rice. Leftovers keep 4 days in the fridge; reheat to 165°F."
+    ],
+    "tags": [
+      "dinner",
+      "instant-pot",
+      "chicken-thighs",
+      "honey",
+      "garlic",
+      "meal-prep",
+      "cheap",
+      "high-protein",
+      "contains-soy",
+      "contains-wheat"
+    ],
+    "sections": [
+      "Instant Pot",
+      "Dinner",
+      "Bachelor Meals"
+    ],
+    "seasoning": {
+      "base": "Nature's Seasoning, plenty of fresh garlic, honey, less-sodium soy sauce and a splash of vinegar",
+      "tryThis": [
+        "1/4 tsp crushed red pepper flakes or a dash of Hill Country Fare hot sauce for sweet-heat",
+        "sliced green onions and a squeeze of lime right before serving",
+        "swap frozen green beans for broccoli florets or frozen peas"
+      ],
+      "tip": "Always scrape the bottom clean after searing and add the cornstarch slurry only after pressure cooking — that prevents a Burn warning. Use tamari or gluten-free soy sauce if cooking for a gluten-free crew."
+    }
+  },
+  {
+    "id": "wingscrew-light-banana-pudding-cups",
+    "title": "WingsCrew Light Banana Pudding Cups",
+    "sourceUrl": null,
+    "inspiredBy": false,
+    "servings": 6,
+    "totalMinutes": 15,
+    "notes": "Our take: the church-potluck banana pudding, lightened up and portioned into cups. Instant vanilla pudding gets whisked with milk and plain Greek yogurt for extra protein and less sugar per bite, then layered with vanilla wafers and fresh banana. J D's spin: a spoon of honey and a pinch of cinnamon in the pudding, and a tiny pinch of salt to wake up the vanilla. Cheap brand picks: Great Value instant vanilla pudding mix, Great Value vanilla wafers, Great Value plain Greek yogurt (Walmart), bananas (~$0.20 each), Hill Country Fare honey (H-E-B). Rough cost: about 60¢ a cup (estimate).",
+    "ingredients": [
+      {
+        "item": "box instant vanilla pudding mix (Great Value, 3.4 oz)",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "item": "cold milk (Hill Country Fare or Great Value)",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "plain Greek yogurt (Great Value)",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "honey (Hill Country Fare)",
+        "qty": 1,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "ground cinnamon (Great Value)",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "item": "salt (light pinch)",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "item": "vanilla wafers (Great Value)",
+        "qty": 30,
+        "unit": ""
+      },
+      {
+        "item": "ripe bananas, sliced (Walmart)",
+        "qty": 3,
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "In a bowl, whisk the pudding mix and 1 1/2 cups cold milk for 2 minutes until it starts to thicken. (Using less milk than the box says is on purpose: the yogurt adds the rest of the creaminess.)",
+      "Whisk in the Greek yogurt, honey, cinnamon and pinch of salt until smooth. Let stand 5 minutes to set.",
+      "Set out 6 cups, small jars or bowls. Layer in each: 3 wafers, a few banana slices, then a big spoon of pudding. Repeat once.",
+      "Top each cup with a couple of crushed wafers. Slice bananas right before layering so they stay bright.",
+      "Cover and chill at least 1 to 2 hours so the wafers soften into cake. Best eaten within 2 days; keep refrigerated."
+    ],
+    "tags": [
+      "dessert",
+      "snack",
+      "no-bake",
+      "bananas",
+      "honey",
+      "cheap",
+      "make-ahead",
+      "kid-friendly",
+      "contains-dairy",
+      "contains-gluten",
+      "contains-wheat"
+    ],
+    "sections": [
+      "Bachelor Sweets"
+    ],
+    "seasoning": {
+      "base": "Vanilla, honey, a pinch of cinnamon and a light pinch of salt",
+      "tryThis": [
+        "swap the vanilla mix for banana cream or sugar-free vanilla pudding",
+        "drizzle 1 tsp warm peanut butter on top of each cup",
+        "make it one big dish in an 8x8 pan instead of cups"
+      ],
+      "tip": "Brown spots on bananas mean more sweetness, but use firm-ripe ones here so the slices hold up. Plain Greek yogurt keeps the protein up and the sugar down; vanilla Greek yogurt works too but makes it sweeter."
+    }
+  },
+  {
+    "id": "wingscrew-grilled-bacon-wrapped-honey-garlic-thighs",
+    "title": "WingsCrew Grilled Bacon-Wrapped Honey Garlic Thighs",
+    "sourceUrl": null,
+    "inspiredBy": false,
+    "servings": 4,
+    "totalMinutes": 45,
+    "notes": "Our take: boneless chicken thighs, each wrapped in a strip of bacon and cooked low and slow on the cool side of the grill, then brushed with a honey garlic glaze and crisped over the flame at the end so the honey doesn't burn. Cheap thighs plus one pack of bacon makes it feel like a cookout splurge. J D's spin: Nature's Seasoning and fresh garlic, light salt since the bacon brings plenty. Cheap brand picks: H-E-B or Great Value boneless skinless chicken thighs (family pack), Great Value hickory smoked bacon (regular cut), Hill Country Fare honey, fresh garlic, Morton Nature's Seasons. Rough cost: about $2.25 a serving (estimate).",
+    "ingredients": [
+      {
+        "item": "boneless skinless chicken thighs (H-E-B or Great Value family pack)",
+        "qty": 2,
+        "unit": "lb"
+      },
+      {
+        "item": "bacon, regular cut, 1 slice per thigh (Great Value)",
+        "qty": 8,
+        "unit": "slices"
+      },
+      {
+        "item": "Nature's Seasoning (Morton)",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "garlic powder (Great Value)",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "honey (Hill Country Fare)",
+        "qty": 3,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "fresh garlic, minced",
+        "qty": 3,
+        "unit": "cloves"
+      },
+      {
+        "item": "butter (Hill Country Fare)",
+        "qty": 1,
+        "unit": "Tbsp"
+      },
+      {
+        "item": "soy sauce or Worcestershire (Great Value)",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "wooden toothpicks, soaked in water 15 minutes",
+        "qty": 8,
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Soak the toothpicks. Set up the grill for two-zone heat: one side hot, one side off or low, aiming for about 375 to 400°F with the lid closed.",
+      "Pat the thighs dry, season both sides with Nature's Seasoning and garlic powder (no extra salt; the bacon is salty). Roll or fold each thigh into a bundle, wrap with 1 slice of bacon, and pin the end with a toothpick.",
+      "Place the bundles seam-side down on the cool side of the grill. Close the lid and cook 20 to 25 minutes, turning once, until they read about 155°F in the thickest part.",
+      "Meanwhile, warm the honey, minced garlic, butter and soy sauce in a small pan or the microwave (20 to 30 seconds) and stir. Keep it away from the raw chicken; set out a clean brush.",
+      "Brush the bundles with glaze and move them to the hot side. Grill 2 to 3 minutes per side to crisp the bacon, glazing again, until the chicken reads at least 165°F (thighs are juiciest at 175°F). Watch closely; honey burns fast.",
+      "Rest 5 minutes, pull the toothpicks, and serve. Refrigerate leftovers within 2 hours and reheat to 165°F."
+    ],
+    "tags": [
+      "dinner",
+      "grill",
+      "chicken-thighs",
+      "chicken",
+      "bacon",
+      "honey",
+      "garlic",
+      "high-protein",
+      "gluten-free",
+      "contains-dairy",
+      "contains-soy"
+    ],
+    "sections": [
+      "Grill",
+      "Dinner"
+    ],
+    "seasoning": {
+      "base": "Nature's Seasoning, garlic powder, fresh garlic and honey, no added salt",
+      "tryThis": [
+        "add a pinch of cayenne or chipotle to the glaze for sweet heat",
+        "tuck a strip of pickled jalapeño inside each thigh before wrapping",
+        "swap the glaze for BBQ sauce cut with a spoon of honey"
+      ],
+      "tip": "Regular-cut bacon crisps in time; thick-cut stays flabby before the chicken is done. Use gluten-free tamari or skip the soy if you need it truly gluten-free, or bake at 400°F on a rack 30 to 35 minutes if it's raining."
+    }
+  },
+  {
+    "id": "wingscrew-ip-ham-hashbrown-egg-casserole",
+    "title": "WingsCrew Ham, Hash Brown & Sharp Cheddar Egg Casserole (Instant Pot)",
+    "sourceUrl": null,
+    "inspiredBy": false,
+    "servings": 4,
+    "totalMinutes": 55,
+    "notes": "Our take: a cowboy breakfast casserole made in a small pan inside the Instant Pot, so it steams soft and fluffy with no oven and no babysitting. Frozen hash browns on the bottom, ham, onion and pepper, then eggs and sharp cheddar on top. Slice it into wedges for the week. J D's spin: Nature's Seasoning, garlic, light salt, and extra sharp cheddar on top. Cheap brand picks: Hill Country Fare large eggs and shredded sharp cheddar (H-E-B), Great Value frozen shredded hash browns and diced ham (Walmart), Morton Nature's Seasons. Rough cost: about $1.50 a serving (estimate).",
+    "ingredients": [
+      {
+        "item": "frozen shredded hash browns (Great Value)",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "item": "diced cooked ham (Great Value, or leftover ham)",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "shredded sharp cheddar, divided (Hill Country Fare)",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "item": "onion, diced",
+        "qty": 0.5,
+        "unit": ""
+      },
+      {
+        "item": "bell pepper, diced",
+        "qty": 0.5,
+        "unit": ""
+      },
+      {
+        "item": "large eggs (Hill Country Fare)",
+        "qty": 6,
+        "unit": ""
+      },
+      {
+        "item": "milk",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "item": "Nature's Seasoning (Morton)",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "item": "garlic powder (Great Value)",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "item": "black pepper",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "item": "butter or cooking spray for the pan",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "item": "water for the pot",
+        "qty": 1,
+        "unit": "cup"
+      }
+    ],
+    "steps": [
+      "Grease a 7-inch round pan or 1.5-quart oven-safe dish that fits in a 6-quart or larger Instant Pot.",
+      "Spread the frozen hash browns in the pan. Top with the ham, onion, bell pepper and 3/4 cup of the cheddar.",
+      "Whisk the eggs, milk, Nature's Seasoning, garlic powder and pepper (the ham and cheese bring the salt). Pour over the pan and sprinkle the last 1/4 cup cheddar on top. Cover the pan loosely with foil.",
+      "Pour 1 cup water into the Instant Pot, set in the trivet, and lower the pan on with a foil sling or the trivet handles.",
+      "Lock the lid, set the valve to Sealing, and cook on High pressure 25 minutes. Let the pressure release naturally 10 minutes, then quick-release the rest.",
+      "Lift out the pan. The center should be set, not wet, and read 160°F. If not, re-seal and cook 3 to 5 minutes more. Rest 5 minutes, then cut into wedges.",
+      "Refrigerate leftovers up to 4 days; reheat slices to 165°F (about 60 to 90 seconds in the microwave)."
+    ],
+    "tags": [
+      "breakfast",
+      "instant-pot",
+      "eggs",
+      "ham",
+      "potatoes",
+      "sharp-cheddar",
+      "meal-prep",
+      "high-protein",
+      "gluten-free",
+      "contains-egg",
+      "contains-dairy"
+    ],
+    "sections": [
+      "Instant Pot",
+      "Breakfast",
+      "Bachelor Meals"
+    ],
+    "seasoning": {
+      "base": "Nature's Seasoning, garlic powder and black pepper, light salt",
+      "tryThis": [
+        "swap ham for crumbled cooked bacon or breakfast sausage",
+        "stir a spoon of Ro-Tel (drained) into the eggs for a Tex-Mex wedge",
+        "serve a wedge in a warm flour tortilla with salsa"
+      ],
+      "tip": "Covering the pan with foil keeps condensation from making the top soggy. Check the diced ham label if you need it strictly gluten-free."
+    }
   }
 ]
