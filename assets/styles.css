@@ -1036,3 +1036,156 @@ h1 {
 .printables-grid {
   max-width: none;
 }
+
+.printables-card-link {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  color: inherit;
+  text-decoration: none;
+}
+
+.printables-card-link:focus-visible,
+.printables-buy:focus-visible,
+.buy-button:focus-visible,
+.product-back a:focus-visible,
+.policy-copy a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.printables-buy {
+  display: inline-block;
+  margin-top: 0.85rem;
+  color: var(--gold);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-underline-offset: 0.18em;
+}
+
+.product-page .product {
+  padding: 1.4rem 0 2.2rem;
+}
+
+.product-layout {
+  display: grid;
+  gap: 1.4rem;
+}
+
+.product-cover {
+  display: block;
+  width: min(100%, 28rem);
+  height: auto;
+  border-radius: 14px;
+  background: #0e0d0b;
+}
+
+.product-page h1 {
+  max-width: 18ch;
+  font-size: clamp(2rem, 8vw, 3.4rem);
+  line-height: 1.05;
+}
+
+.product-price {
+  margin-top: 0.85rem;
+  color: var(--gold);
+  font-weight: 650;
+  font-size: 1.35rem;
+}
+
+.product-note,
+.product-description,
+.policy-copy p,
+.policy-copy li {
+  margin-top: 0.9rem;
+  color: var(--muted);
+  font-size: 1.02rem;
+  line-height: 1.55;
+}
+
+.product-description,
+.policy-copy p {
+  color: var(--cream);
+}
+
+.product-actions {
+  margin-top: 1.25rem;
+}
+
+.buy-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.85rem;
+  padding: 0 1.2rem;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--gold-ink);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.buy-button:hover,
+.buy-button:focus-visible {
+  background: #e3bc63;
+  color: var(--gold-ink);
+}
+
+.product-back {
+  margin: 0 0 1rem;
+}
+
+.product-copy .product-back {
+  margin: 1.1rem 0 0;
+}
+
+.product-back a,
+.policy-copy a {
+  color: var(--cream);
+  text-underline-offset: 0.18em;
+}
+
+.policy-copy .find-us a {
+  color: var(--gold);
+}
+
+.policy-page h1 {
+  max-width: 14ch;
+  font-size: clamp(2.3rem, 10vw, 4rem);
+  line-height: 0.95;
+}
+
+.policy-copy ul {
+  margin: 0.7rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.footer-policies a {
+  text-underline-offset: 0.18em;
+}
+
+.shirts-products {
+  margin-top: 1.4rem;
+}
+
+.shirts-products .panel h3 {
+  font-size: 1.15rem;
+  line-height: 1.25;
+}
+
+.product-page.shirts-product h1,
+.product-page h1 {
+  max-width: 22ch;
+}
+
+@media (min-width: 800px) {
+  .product-layout {
+    grid-template-columns: minmax(16rem, 22rem) 1fr;
+    align-items: start;
+    gap: 2rem;
+  }
+
+  .product-cover {
+    width: 100%;
+  }
+}

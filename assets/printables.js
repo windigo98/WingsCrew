@@ -5,6 +5,7 @@
 // blurb  One line under the title
 // price  Shown under the blurb, e.g. "$5.99 printable PDF"
 // url    Payhip product link (https://payhip.com/b/...). Opens in a new tab.
+// slug   Product page path under /printables/, e.g. dino-cuddle-friends
 // image  Relative path under assets/printables/, a .webp cover
 // alt    Cover alt text
 // badge  Small label above the title
@@ -19,6 +20,7 @@ window.WINGS_PRINTABLES = {
       blurb: "Try before you buy! 8 free kawaii coloring pages from 4 WingsCrew books (Dinosaurs, Trucks, Unicorns & Christmas). Printable US Letter + A4 PDFs.",
       price: "Free ($0)",
       url: "https://payhip.com/b/8xOYQ",
+      slug: "free-sampler",
       image: "assets/printables/free-sampler.webp",
       imageWidth: 800,
       imageHeight: 1035,
@@ -30,6 +32,7 @@ window.WINGS_PRINTABLES = {
       blurb: "Dino Cuddle Friends + Honk Honk Hugs in one download. 60 coloring pages, Letter + A4 PDFs.",
       price: "$9.99 printable PDF",
       url: "https://payhip.com/b/vy31N",
+      slug: "kids-coloring-bundle",
       image: "assets/printables/kids-coloring-bundle.webp",
       imageWidth: 800,
       imageHeight: 800,
@@ -41,6 +44,7 @@ window.WINGS_PRINTABLES = {
       blurb: "Kids truck coloring book.",
       price: "$5.99 printable PDF",
       url: "https://payhip.com/b/6xM75",
+      slug: "honk-honk-hugs",
       image: "assets/printables/honk-honk-hugs.webp",
       imageWidth: 800,
       imageHeight: 600,
@@ -52,6 +56,7 @@ window.WINGS_PRINTABLES = {
       blurb: "30 busy, happy kawaii dinosaur scenes with bold, easy outlines for ages 3 to 6. Letter + A4 printable PDFs.",
       price: "$5.99 printable PDF",
       url: "https://payhip.com/b/xhtMj",
+      slug: "dino-cuddle-friends",
       image: "assets/printables/dino-cuddle-friends.webp",
       imageWidth: 800,
       imageHeight: 600,
@@ -63,6 +68,7 @@ window.WINGS_PRINTABLES = {
       blurb: "30 soft, sparkly unicorn scenes for little colorers.",
       price: "$5.99 printable PDF",
       url: "https://payhip.com/b/BR02t",
+      slug: "rainbow-sprinkle-unicorns",
       image: "assets/printables/rainbow-sprinkle-unicorns.webp",
       imageWidth: 800,
       imageHeight: 1035,
@@ -74,6 +80,7 @@ window.WINGS_PRINTABLES = {
       blurb: "30 busy, cute ocean scenes with smiling sea animals.",
       price: "$5.99 printable PDF",
       url: "https://payhip.com/b/P7z3c",
+      slug: "cute-ocean-friends",
       image: "assets/printables/cute-ocean-friends.webp",
       imageWidth: 800,
       imageHeight: 1035,
@@ -85,6 +92,7 @@ window.WINGS_PRINTABLES = {
       blurb: "30 cozy, cute Christmas scenes for little colorers.",
       price: "$5.99 printable PDF",
       url: "https://payhip.com/b/MCmkb",
+      slug: "jingle-sparkle-christmas",
       image: "assets/printables/jingle-sparkle-christmas.webp",
       imageWidth: 800,
       imageHeight: 1035,
@@ -96,6 +104,7 @@ window.WINGS_PRINTABLES = {
       blurb: "30 gentle scenes that tell the Nativity story.",
       price: "$5.99 printable PDF",
       url: "https://payhip.com/b/DyV7I",
+      slug: "reason-for-the-season",
       image: "assets/printables/reason-for-the-season.webp",
       imageWidth: 800,
       imageHeight: 1035,
@@ -107,6 +116,7 @@ window.WINGS_PRINTABLES = {
       blurb: "Two Christmas books together: sparkle, plus the Nativity story.",
       price: "$9.99 printable PDF",
       url: "https://payhip.com/b/nNUrx",
+      slug: "christmas-coloring-bundle",
       image: "assets/printables/christmas-bundle.webp",
       imageWidth: 800,
       imageHeight: 600,
@@ -160,6 +170,12 @@ window.WINGS_PRINTABLES = {
     return src;
   }
 
+  function printablePage(slug) {
+    if (typeof slug !== "string") return "";
+    if (!/^[a-z0-9-]+$/.test(slug)) return "";
+    return "/printables/" + slug + "/";
+  }
+
   // Cards store a root-relative assets/ path. From /printables/ that path
   // has to step up one folder, including on a project-site prefix.
   function coverSrc(src) {
@@ -175,7 +191,7 @@ window.WINGS_PRINTABLES = {
     if (!Array.isArray(items)) return [];
     return items
       .filter(function (item) {
-        return item && item.name && printableUrl(item.url);
+        return item && item.name && printableUrl(item.url) && printablePage(item.slug);
       })
       .map(function (item) {
         var width = Number(item.imageWidth);
@@ -184,7 +200,8 @@ window.WINGS_PRINTABLES = {
           name: item.name,
           blurb: item.blurb || "",
           price: item.price || "",
-          href: printableUrl(item.url),
+          href: printablePage(item.slug),
+          payhip: printableUrl(item.url),
           image: printableImage(item.image),
           imageWidth: width > 0 && width < 4000 ? Math.round(width) : 0,
           imageHeight: height > 0 && height < 4000 ? Math.round(height) : 0,
@@ -208,9 +225,10 @@ window.WINGS_PRINTABLES = {
         '" />';
     }
     return (
-      '<a class="panel app-card printables-card" href="' +
+      '<article class="panel app-card printables-card">' +
+      '<a class="printables-card-link" href="' +
       escapeHtml(item.href) +
-      '" target="_blank" rel="noopener">' +
+      '">' +
       img +
       '<p class="badge">' +
       escapeHtml(item.badge) +
@@ -224,9 +242,13 @@ window.WINGS_PRINTABLES = {
       (item.price
         ? '<p class="printables-price">' + escapeHtml(item.price) + "</p>"
         : "") +
-      '<span class="open">Get it on Payhip <span aria-hidden="true">↗</span>' +
-      '<span class="sr-only"> (opens in a new tab)</span></span>' +
-      "</a>"
+      '<span class="open">See this printable</span>' +
+      "</a>" +
+      '<a class="printables-buy" href="' +
+      escapeHtml(item.payhip) +
+      '" target="_blank" rel="noopener">Buy on Payhip' +
+      '<span class="sr-only"> (opens in a new tab)</span></a>' +
+      "</article>"
     );
   }
 
