@@ -9,7 +9,11 @@
     sort: "wingscrew-cooks-sort",
     welcome: "wingscrew-cooks-welcome",
     draft: "wingscrew-cooks-draft",
+    shop: "wingscrew-cooks-shop-strip",
   };
+  var SHOP_HIDE_MS = 30 * 24 * 60 * 60 * 1000;
+  var SHOP_BOOKS = "https://wingscrew.com/printables/?utm_source=wingscrew-cooks&utm_medium=app_banner";
+  var SHOP_TEES = "https://wingscrew-clothing.printify.me/collection/clean?utm_source=wingscrew-cooks&utm_medium=app_banner";
   var MAIL_TO = "jdove@wingscrew.com";
   var SITE = "https://wingscrew.com/";
 
@@ -26,6 +30,7 @@
     error: "",
     wakeOn: false,
     welcomed: false,
+    shopHidden: false,
     draft: emptyDraft(),
   };
 
@@ -342,6 +347,37 @@
     return '<p class="legal">© 2026 ' + siteWord() + ". All rights reserved.</p>";
   }
 
+  function shopStripHidden() {
+    try {
+      var raw = localStorage.getItem(KEYS.shop);
+      if (!raw) return false;
+      var at = Number(raw);
+      if (!isFinite(at) || at <= 0) return false;
+      if (Date.now() - at >= SHOP_HIDE_MS) {
+        localStorage.removeItem(KEYS.shop);
+        return false;
+      }
+      return true;
+    } catch (error) {
+      return false;
+    }
+  }
+
+  function shopStrip() {
+    if (state.shopHidden) return "";
+    return (
+      '<aside class="shop-strip" aria-label="Shop WingsCrew">' +
+      '<div class="wrap shop-strip-inner">' +
+      '<p class="shop-strip-copy">Love WingsCrew? Shop kids\' coloring books &amp; WingsCrew tees</p>' +
+      '<p class="shop-strip-links">' +
+      '<a href="' + SHOP_BOOKS + '" target="_blank" rel="noopener">Coloring books</a>' +
+      '<a href="' + SHOP_TEES + '" target="_blank" rel="noopener">Tees</a>' +
+      "</p>" +
+      '<button type="button" class="shop-strip-close" data-action="dismiss-shop" aria-label="Close shop strip">×</button>' +
+      "</div></aside>"
+    );
+  }
+
   function topbar() {
     return (
       '<header class="topbar"><div class="wrap bar">' +
@@ -404,7 +440,7 @@
   function shell(body, cook) {
     document.body.classList.toggle("has-tabs", !cook);
     document.body.classList.toggle("cook-page", !!cook);
-    return topbar() + '<main id="main" class="wrap">' + body + "</main>" + (cook ? "" : footer() + tabbar());
+    return topbar() + (cook ? "" : shopStrip()) + '<main id="main" class="wrap">' + body + "</main>" + (cook ? "" : footer() + tabbar());
   }
 
   function homeView() {
@@ -1010,6 +1046,17 @@
       render({ nav: true });
       return;
     }
+    if (action === "dismiss-shop") {
+      state.shopHidden = true;
+      try { localStorage.setItem(KEYS.shop, String(Date.now())); } catch (error) { /* still hide it this visit */ }
+      render({ stay: true });
+      var heading = document.querySelector("#main h1, #main .step-text");
+      if (heading) {
+        if (!heading.hasAttribute("tabindex")) heading.setAttribute("tabindex", "-1");
+        try { heading.focus({ preventScroll: true }); } catch (error) { heading.focus(); }
+      }
+      return;
+    }
     if (action === "copy-recipe") {
       var copied = recipePlain(readShareForm());
       S.copyText(copied).then(function () {
@@ -1143,6 +1190,7 @@
     try { savedSort = localStorage.getItem(KEYS.sort) || ""; } catch (error) { savedSort = ""; }
     if (savedSort === "book" || savedSort === "rating" || savedSort === "title") state.sort = savedSort;
     try { state.welcomed = localStorage.getItem(KEYS.welcome) === "1"; } catch (error) { state.welcomed = false; }
+    state.shopHidden = shopStripHidden();
     var savedDraft = loadJson(KEYS.draft, null);
     if (savedDraft && typeof savedDraft === "object" && !Array.isArray(savedDraft)) {
       var blank = emptyDraft();
