@@ -274,7 +274,7 @@ regen.pages.forEach(function (page) {
 });
 
 var pageHtml = fs.readFileSync(path.join(__dirname, "index.html"), "utf8");
-assert.ok(pageHtml.indexOf("© 2026") !== -1);
+assert.ok(pageHtml.indexOf("© 2027") !== -1);
 
 console.log("ok");
 console.log("shirts " + shirts.length + " new " + NEW_SHIRTS.length);
