@@ -54,7 +54,7 @@ Family-friendly shirts from the Clean collection also have pages under [`/shirts
 
 The footer links to [`/refund-policy/`](refund-policy/index.html), [`/contact/`](contact/index.html), and [`/privacy/`](privacy/index.html).
 
-The footer already has “© 2026 WingsCrew. All rights reserved.”
+The footer already has “© 2027 WingsCrew. All rights reserved.”
 
 ## Caught Red-Handed, multi-phone
 
@@ -116,4 +116,4 @@ GitHub then serves this project on `wingscrew.com` and redirects `www.wingscrew.
 
 ## License
 
-Copyright (c) 2026 WingsCrew (windigo98). All rights reserved. The source is published for viewing only. See [LICENSE](LICENSE).
+Copyright (c) 2027 WingsCrew (windigo98). All rights reserved. The source is published for viewing only. See [LICENSE](LICENSE).

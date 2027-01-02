@@ -344,7 +344,7 @@
   }
 
   function legalLine() {
-    return '<p class="legal">© 2026 ' + siteWord() + ". All rights reserved.</p>";
+    return '<p class="legal">© 2027 ' + siteWord() + ". All rights reserved.</p>";
   }
 
   function shopStripHidden() {

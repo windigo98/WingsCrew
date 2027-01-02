@@ -1,4 +1,4 @@
-/* Highkeep service worker. © 2026 WingsCrew. All rights reserved.
+/* Highkeep service worker. © 2027 WingsCrew. All rights reserved.
    Deliberately tiny. It does NOT cache anything, so new versions of the app always load normally.
    Its only jobs: let the page show notifications, and open Highkeep when a notification is tapped. */
 self.addEventListener('install',function(){self.skipWaiting();});
